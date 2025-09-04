@@ -1,0 +1,84 @@
+html,body{height:100%}
+body {
+    background-color: #f8f9fa;
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.navbar {
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.nav-link {
+    transition: all 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+    color: #ff4c68 !important;
+}
+
+.btn-primary {
+    background-color: #ff4c68;
+    border-color: #ff4c68;
+}
+
+.btn-primary:hover {
+    background-color: #ff4c68;
+    border-color: #ff4c68;
+    opacity: 0.9;
+}
+
+.product-card {
+    transition: all 0.3s ease-in-out;
+    border: none;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(0,0,0,0.2);
+}
+
+.product-card img {
+    cursor: pointer;
+}
+
+.btn-floating {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease-in-out;
+    color: #ff4c68;
+    border: 1px solid #ff4c68;
+}
+
+.btn-floating:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px rgba(255,255,255,0.3);
+    background-color: #ff4c68;
+    color: white;
+}
+
+.page-link {
+    color: #ff4c68;
+}
+
+.page-item.active .page-link {
+    background-color: #ff4c68;
+    border-color: #ff4c68;
+}
+
+.alert-success {
+    background-color: #28a745;
+    color: white;
+}
+
+.alert-danger {
+    background-color: #dc3545;
+    color: white;
+}

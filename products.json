@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop",
+        "price": 1200,
+        "image": "https://m.media-amazon.com/images/I/611DiOFTVfL.jpg",
+        "description": "A high-performance laptop for all your needs."
+    },
+    {
+        "id": 2,
+        "name": "Mouse",
+        "price": 25,
+        "image": "https://i5.walmartimages.com/seo/Wired-Mouse-USB-Wired-Computer-Mouse-Mice-1600DPI-3-Adjustable-Levels-4-Button-Ergonomic-Mice-Home-and-Office-Mouse-for-Laptop-PC-Desktop-Notebook_4020cf95-c28d-4fef-9bfa-205a70203442.9b93a603eca5d01ee0dbd14875a59d01.jpeg", 
+        "description": "A comfortable and responsive mouse."
+    },
+    {
+        "id": 3,
+        "name": "Keyboard",
+        "price": 75,
+        "image": "https://m.media-amazon.com/images/I/61lKrGlhfoL._UF1000%2C1000_QL80_.jpg",
+        "description": "A mechanical keyboard with customizable RGB lighting."
+    },
+    {
+        "id": 4,
+        "name": "Monitor",
+        "price": 300,
+        "image": "https://m.media-amazon.com/images/I/71YaebpG%2BmL.jpg",
+        "description": "A 27-inch 4K monitor with stunning visuals."
+    },
+    {
+        "id": 5,
+        "name": "Headphones",
+        "price": 150,
+        "image": "https://m.media-amazon.com/images/I/51f7KKP25PL.jpg",
+        "description": "Noise-cancelling headphones for an immersive audio experience."
+    },
+    {
+        "id": 6,
+        "name": "Webcam",
+        "price": 50,
+        "image": "https://m.media-amazon.com/images/I/81YJvEdEkGL.jpg",
+        "description": "A 1080p webcam for clear video calls."
+    },
+    {
+        "id": 7,
+        "name": "Printer",
+        "price": 200,
+        "image": "https://m.media-amazon.com/images/I/61CCkI4GcSL._UF894%2C1000_QL80_.jpg",
+        "description": "A multi-function printer for home and office use."
+    },
+    {
+        "id": 8,
+        "name": "Speaker",
+        "price": 100,
+        "image": "https://i5.walmartimages.com/seo/Bose-SoundLink-Max-Waterproof-Wireless-Bluetooth-Portable-Speaker-Black_96a2b5de-3927-457e-b3f2-9e407eb2223e.0bb1d2695da623c9028a5beec889a4e8.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768", 
+        "description": "Portable Bluetooth speaker with rich bass."
+    },
+    {
+        "id": 9,
+        "name": "Microphone",
+        "price": 70,
+        "image": "https://m.media-amazon.com/images/I/41V9qdi9wRL.jpg",
+        "description": "USB microphone for clear audio recording."
+    },
+    {
+        "id": 10,
+        "name": "External Hard Drive",
+        "price": 150,
+        "image": "https://pyxis.nymag.com/v1/imgs/2cc/d1a/a5db40c0c562f5ad9c21ce12e5f7f94bd6.rsquare.w600.jpg",
+        "description": "1TB external hard drive for all your storage needs."
+    }
+]
